@@ -1,0 +1,241 @@
+{
+  "runId": "windows-quick-setup-mvp-figma-001",
+  "phase": "phase3",
+  "step": "phase3-figma-v1-frozen-git-project-initialized",
+  "file": {
+    "fileKey": "F5DINyIYzlXEbGfMbuz8oW",
+    "fileUrl": "https://www.figma.com/design/F5DINyIYzlXEbGfMbuz8oW",
+    "name": "Windows Quick Setup · MVP 原型",
+    "editorType": "design"
+  },
+  "designFreeze": {
+    "id": "WQS-MVP-Figma-v1.0",
+    "date": "2026-08-30",
+    "status": "frozen-for-implementation",
+    "baselineDocument": "design/FIGMA-BASELINE.md",
+    "visualSourceOfTruth": "Figma current canvas",
+    "implementationSourceOfTruth": "Figma current canvas + design/FIGMA-BASELINE.md",
+    "allowedChanges": "Only versioned visual or interaction changes with a recorded reason",
+    "nextPhase": "Tauri 2 + Svelte project scaffold"
+  },
+  "font": {
+    "designSource": ["Segoe UI Variable", "Microsoft YaHei"],
+    "figmaVerifiedFallback": "Noto Sans SC",
+    "implementationMapping": "Segoe UI Variable / Microsoft YaHei"
+  },
+  "entities": {
+    "pages": {
+      "foundations": {
+        "id": "0:1",
+        "name": "00 · Foundations"
+      }
+    },
+    "foundations": {
+      "collections": {
+        "Primitives": { "id": "VariableCollectionId:4:2", "mode": "4:0", "modeName": "Value" },
+        "Color": { "id": "VariableCollectionId:4:3", "mode": "4:1", "modeName": "Soft Light" },
+        "Spacing": { "id": "VariableCollectionId:4:4", "mode": "4:2", "modeName": "Value" },
+        "Shape": { "id": "VariableCollectionId:4:5", "mode": "4:3", "modeName": "Value" },
+        "Size": { "id": "VariableCollectionId:4:6", "mode": "4:4", "modeName": "Value" },
+        "Typography Primitives": { "id": "VariableCollectionId:4:7", "mode": "4:5", "modeName": "Value" },
+        "Typography": { "id": "VariableCollectionId:4:8", "mode": "4:6", "modeName": "Value" }
+      },
+      "primitiveColors": {
+        "blue/050": "VariableID:5:2", "blue/100": "VariableID:5:3", "blue/200": "VariableID:5:4", "blue/300": "VariableID:5:5", "blue/400": "VariableID:5:6", "blue/500": "VariableID:5:7", "blue/600": "VariableID:5:8", "blue/700": "VariableID:5:9", "blue/800": "VariableID:5:10", "blue/900": "VariableID:5:11",
+        "mist/050": "VariableID:5:12", "mist/100": "VariableID:5:13", "mist/200": "VariableID:5:14", "mist/300": "VariableID:5:15",
+        "gray/050": "VariableID:5:16", "gray/100": "VariableID:5:17", "gray/200": "VariableID:5:18", "gray/300": "VariableID:5:19", "gray/400": "VariableID:5:20", "gray/500": "VariableID:5:21", "gray/600": "VariableID:5:22", "gray/700": "VariableID:5:23", "gray/800": "VariableID:5:24", "gray/900": "VariableID:5:25",
+        "lavender/100": "VariableID:5:26", "lavender/200": "VariableID:5:27", "lavender/300": "VariableID:5:28",
+        "green/100": "VariableID:5:29", "green/500": "VariableID:5:30", "green/700": "VariableID:5:31",
+        "amber/100": "VariableID:5:32", "amber/500": "VariableID:5:33", "amber/700": "VariableID:5:34",
+        "red/100": "VariableID:5:35", "red/500": "VariableID:5:36", "red/700": "VariableID:5:37",
+        "white/700": "VariableID:5:38", "white/1000": "VariableID:5:39", "black/1000": "VariableID:5:40"
+      },
+      "semanticColors": {
+        "color/background/canvas": "VariableID:6:2", "color/background/surface": "VariableID:6:3", "color/background/surface-soft": "VariableID:6:4", "color/background/sidebar": "VariableID:6:5", "color/background/selected": "VariableID:6:6", "color/background/brand": "VariableID:6:7", "color/background/brand-strong": "VariableID:6:8",
+        "color/text/primary": "VariableID:6:9", "color/text/secondary": "VariableID:6:10", "color/text/tertiary": "VariableID:6:11", "color/text/on-brand": "VariableID:6:12",
+        "color/icon/primary": "VariableID:6:13", "color/icon/secondary": "VariableID:6:14", "color/icon/on-brand": "VariableID:6:15",
+        "color/border/subtle": "VariableID:6:16", "color/border/default": "VariableID:6:17", "color/border/brand": "VariableID:6:18",
+        "color/status/success": "VariableID:6:19", "color/status/success-soft": "VariableID:6:20", "color/status/warning": "VariableID:6:21", "color/status/warning-soft": "VariableID:6:22", "color/status/danger": "VariableID:6:23", "color/status/danger-soft": "VariableID:6:24", "color/status/info": "VariableID:6:25", "color/status/info-soft": "VariableID:6:26",
+        "color/effect/glass-fill": "VariableID:6:27", "color/effect/glass-border": "VariableID:6:28", "color/effect/illustration-wash": "VariableID:6:29", "color/effect/illustration-highlight": "VariableID:6:30"
+      },
+      "geometryAndTypography": {
+        "spacing": { "spacing/0": "VariableID:8:2", "spacing/2": "VariableID:8:3", "spacing/4": "VariableID:8:4", "spacing/6": "VariableID:8:5", "spacing/8": "VariableID:8:6", "spacing/10": "VariableID:8:7", "spacing/12": "VariableID:8:8", "spacing/16": "VariableID:8:9", "spacing/20": "VariableID:8:10", "spacing/24": "VariableID:8:11", "spacing/28": "VariableID:8:12", "spacing/32": "VariableID:8:13", "spacing/40": "VariableID:8:14", "spacing/48": "VariableID:8:15", "spacing/56": "VariableID:8:16", "spacing/64": "VariableID:8:17", "spacing/80": "VariableID:8:18" },
+        "shape": { "radius/none": "VariableID:8:19", "radius/xs": "VariableID:8:20", "radius/sm": "VariableID:8:21", "radius/md": "VariableID:8:22", "radius/lg": "VariableID:8:23", "radius/xl": "VariableID:8:24", "radius/2xl": "VariableID:8:25", "radius/pill": "VariableID:8:26" },
+        "size": { "control/height-sm": "VariableID:8:27", "control/height-md": "VariableID:8:28", "control/height-lg": "VariableID:8:29", "nav/item-height": "VariableID:8:30", "sidebar/width": "VariableID:8:31", "content/max-width": "VariableID:8:32", "icon/sm": "VariableID:8:33", "icon/md": "VariableID:8:34", "icon/lg": "VariableID:8:35", "button/icon": "VariableID:8:36" },
+        "typographyPrimitives": { "family/ui": "VariableID:8:37", "family/implementation": "VariableID:8:38", "family/fallback": "VariableID:8:39", "style/regular": "VariableID:8:40", "style/medium": "VariableID:8:41", "style/bold": "VariableID:8:42" },
+        "typography": { "size/display": "VariableID:8:43", "size/title": "VariableID:8:44", "size/section": "VariableID:8:45", "size/card": "VariableID:8:46", "size/body": "VariableID:8:47", "size/body-small": "VariableID:8:48", "size/meta": "VariableID:8:49", "line-height/display": "VariableID:8:50", "line-height/title": "VariableID:8:51", "line-height/section": "VariableID:8:52", "line-height/card": "VariableID:8:53", "line-height/body": "VariableID:8:54", "line-height/body-small": "VariableID:8:55", "line-height/meta": "VariableID:8:56" },
+        "textStyles": {
+          "Display/Title": "S:42d59fe9f77f209a1c85f80865e7dcfc2a694943,", "Heading/Section": "S:1bd2800bd6429a2ed22e7e0586290ea5b563625a,", "Heading/Card": "S:4443233781aa2134e1eb396b6b39869c1b3d24cc,", "Body/Primary": "S:c7dd47e13b37a051cc53f3178dbceacb3a9a93a6,", "Body/Secondary": "S:88b5a7ca81ac79a2b374bd7dbc7c0b31344ae481,", "Label/Control": "S:e5e7783dc3f452bae130b075b1a55488d593d8b6,", "Label/Meta": "S:1433dcb5f8b84eaadce7f0dc155dad65ee3f3588,", "Button/Primary": "S:5ab41e18d018102cacaa9d85672eeb34000aab28,", "Navigation/Default": "S:43441d4236c47375d8a68b9e61e00f89c235d137,", "Navigation/Selected": "S:a5b9a8070f88b6418e035755310701d526e78576,"
+        },
+        "effectStyles": {
+          "Elevation/Glass": "S:7a463be361e661584ae19ed8e8f6fada0e26edf1,", "Elevation/Card": "S:dfa6b2fc61d1b5302993a0930271ad90cb3916b0,", "Elevation/Control": "S:14847cd5ae8472432d81944b8862d5ab00acbd66,", "Elevation/Focus": "S:8ac4ddd65fee568e08aabe99974d7cf27ee4bcac,"
+        }
+      }
+    },
+    "components": {},
+    "screens": {}
+  },
+  "scope": [
+    "P00 Global Shell and Foundations",
+    "P01 Overview",
+    "P02 System Settings",
+    "P03 Recovery Snapshots",
+    "P04 Apply Progress and Unified Results",
+    "P05 High-risk Confirmation Dialog",
+    "P06 Tray background processing has no independent UI"
+  ],
+  "completedSteps": ["phase0a-codebase-analysis", "phase0b-figma-file-inspection", "phase0c-code-connect-check-n-a", "phase0d-library-discovery", "phase0e-scope-lock", "phase1a-collections", "phase1b-primitive-colors", "phase1c-semantic-colors", "phase1d-geometry-typography", "phase1e-text-and-effect-styles", "phase1f-validation", "phase2a-reference-import", "phase2b-native-p01", "phase2c-native-p02", "phase2d-native-p03-list", "phase2e-native-p03-detail", "phase2f-native-p03-confirm", "phase2g-native-p04-apply", "phase2h-native-p04-apply-success", "phase2i-native-p04-apply-partial", "phase2j-native-p04-apply-failure", "phase2k-native-p04-verify-failure", "phase2l-native-p04-restart", "phase2m-native-p04-restore-confirm", "phase2n-native-p05-risk", "phase2o-native-prototype-reactions-and-smoke-test"],
+  "blocked": {
+    "type": "figma-starter-limits",
+    "pageLimit": "Starter plan allows 3 pages; the requested 7-page taxonomy must be consolidated into 3 pages.",
+    "mcpRateLimit": "Figma MCP reported the Starter-plan tool-call limit after the taxonomy attempt.",
+    "failedOperationAtomic": true,
+    "resumePlan": "批准 PNG 资源位于 00 · Foundations；99 · References 仅保留为空的兼容页；原生页面位于 01 · MVP Screens。后续视觉复核与重建继续使用本地 Native Builder 导入路径。"
+  },
+  "freeImportRoute": {
+    "status": "imported-and-verified",
+    "toolPath": ".tools/image-to-slice",
+    "toolVersion": "1.1.2",
+    "toolCommit": "402c20542f73e41f2393b6dfe3a5096c8c1a9521",
+    "manifestPath": "design/figma-import/import-manifest.json",
+    "readmePath": "design/figma-import/README.md",
+    "buildStatus": "passed",
+    "referenceCount": 14,
+    "referenceHashes": "verified",
+    "importedCount": 14,
+    "importedPage": "00 · Foundations",
+    "importVerification": "all manifest filenames present in the Figma layer tree; intrinsic sizes preserved by plugin import",
+    "nativeBuilderPath": "design/figma-import/native-builder",
+    "nativeScreens": {
+      "p01Overview": {
+        "name": "P01 · 概览 · v6 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 196,
+        "hotspotCount": 4,
+        "status": "created-and-verified"
+      },
+      "p02Settings": {
+        "name": "P02 · 系统设置 · v15 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 179,
+        "hotspotCount": 10,
+        "status": "created-and-verified"
+      },
+      "p03RecoveryList": {
+        "name": "P03 · 恢复快照 · v5 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 144,
+        "hotspotCount": 6,
+        "status": "created-and-verified"
+      },
+      "p03RecoveryDetail": {
+        "name": "P03 · 快照详情 · v3 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 146,
+        "hotspotCount": 2,
+        "status": "created-and-verified"
+      },
+      "p03RecoveryConfirm": {
+        "name": "P03 · 恢复快照确认 · v1 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 170,
+        "hotspotCount": 2,
+        "status": "created-and-verified"
+      },
+      "p03DefaultConfirm": {
+        "name": "P03 · 恢复 Windows 默认确认 · v1 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 165,
+        "hotspotCount": 2,
+        "status": "created-and-verified"
+      },
+      "p04Apply": {
+        "name": "P04 · 应用进度 · v8 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 178,
+        "hotspotCount": 0,
+        "status": "created-and-verified"
+      },
+      "p04ApplySuccess": {
+        "name": "P04 · 应用结果 · 成功 · v1 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 192,
+        "hotspotCount": 1,
+        "status": "created-and-verified"
+      },
+      "p04ApplyPartial": {
+        "name": "P04 · 应用结果 · 部分成功 · v1 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 204,
+        "hotspotCount": 2,
+        "status": "created-and-verified"
+      },
+      "p04ApplyFailure": {
+        "name": "P04 · 应用结果 · 失败 · v2 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 229,
+        "hotspotCount": 10,
+        "status": "created-and-verified"
+      },
+      "p04VerifyFailure": {
+        "name": "P04 · 应用结果 · 验证失败 · v1 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 204,
+        "hotspotCount": 4,
+        "status": "created-and-verified"
+      },
+      "p04Restart": {
+        "name": "P04 · 应用结果 · 需要重启 · v2 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 196,
+        "hotspotCount": 2,
+        "status": "created-and-verified"
+      },
+      "p04RestoreConfirm": {
+        "name": "P04 · 恢复应用前状态确认 · v3 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 226,
+        "hotspotCount": 2,
+        "status": "created-and-verified"
+      },
+      "p05Risk": {
+        "name": "P05 · 高风险设置确认 · v5 · Native UI",
+        "page": "01 · MVP Screens",
+        "nativeLayerCount": 4,
+        "hotspotCount": 2,
+        "status": "created-and-verified"
+      }
+    },
+    "prototype": {
+      "status": "connected-and-smoke-tested",
+      "flowStart": "P01 · 概览 · v6 · Native UI",
+      "reactionCount": 28,
+      "wiredHotspotCount": 27,
+      "totalHotspotCount": 51,
+      "staticHotspotCount": 24,
+      "staticHotspotReasons": ["P02 设置行只保留整行编辑入口，不伪造不存在的独立编辑页", "失败行展开态尚未单独设计", "真实 Windows 重启无法在 Figma 中模拟"],
+      "smokeTest": {
+        "mainFlow": "passed",
+        "route": "P01 · 概览 → P02 · 系统设置 → P05 · 高风险设置确认 → P04 · 应用进度 → P04 · 应用结果 · 成功",
+        "verifiedBehavior": "已在 Figma Prototype 预览中从概览进入系统设置；Native Builder 统计显示 28 条反应、27/51 个热区已接入，P04 顶层页面的 AFTER_TIMEOUT 为 1500ms。"
+      }
+    },
+    "visualAudit": {
+      "status": "applied-and-verified",
+      "reviewer": "Epicurus · professional designer subagent",
+      "auditSource": "Figma Desktop 画布逐页复核；批准 PNG 仅用于核对锁定资产，不替代 Figma 审查",
+      "checks": [
+        "P01-P05 approved PNG assets are reused as locked raster crops; illustration surfaces are not AI-redrawn",
+        "所有原生页左侧插画与底部两个 3D 玻璃牌统一复用 P01 v6 sidebar crop；P05 保留完整 1595 × 986 approved raster",
+        "P01 设置状态去掉冗余副标题，行内元素按卡片中心线垂直对齐",
+        "P02 移除重复的重新读取按钮；选项滚动视口独立于固定标题和应用更改按钮，分组间保留 8px 节奏与底部安全区，警告图标紧跟标题",
+        "P03 快照列表每行只有一个整行入口；进入详情后由开始执行触发唯一一次确认，避免重复确认",
+        "P04 result states use a shared 58px operation-row rhythm, right-aligned status blocks, and an independent record viewport",
+        "P04 操作记录在所有进度/结果/恢复确认态中保持统一安全区；错误行的展开箭头留在状态块边界内",
+        "P04 进度环的方向箭头是有意保留的进度方向提示，不是误叠加图标",
+        "P01 helper copy and P04 success copy were tightened to user-facing, non-redundant wording"
+      ]
+    },
+    "nextAction": "After visual sign-off, start the Tauri 2 + Svelte implementation from the frozen Figma prototype."
+  }
+}

@@ -1,0 +1,28 @@
+# Windows Quick Setup
+
+Windows 11 快速系统设置工具：在一个清晰、可恢复的界面中读取当前系统状态、应用多个设置，并通过应用前快照支持手动恢复。
+
+## 当前阶段
+
+设计基线已冻结为 Figma MVP v1.0，正在进入 Tauri 2 + Svelte 的工程实现阶段。
+
+- [Figma MVP 原型](https://www.figma.com/design/F5DINyIYzlXEbGfMbuz8oW)
+- [Figma 冻结基线](design/FIGMA-BASELINE.md)
+- [设计与导入说明](design/figma-import/README.md)
+- [MVP 产品需求](.trellis/tasks/08-29-windows-quick-setup-mvp/prd.md)
+- [技术设计](.trellis/tasks/08-29-windows-quick-setup-mvp/design.md)
+
+## 设计原则
+
+- Windows 官方接口、策略或命令优先；兼容路径必须可检测、可验证并标记实验性。
+- 不把开发机当前状态当作所有用户的默认值。
+- 每次应用前保存真实用户状态；应用失败不自动回滚，只提供用户主动恢复。
+- UI 以 Figma 冻结原型为唯一视觉依据，插画和复杂材质使用批准资产，不使用相似重绘替代。
+
+## 计划技术栈
+
+Tauri 2、Svelte 5、TypeScript、Vite、Tailwind CSS、shadcn-svelte/Bits UI，以及负责 Windows 设置 provider、快照、验证和权限边界的 Rust 层。
+
+## 开源协议
+
+本项目使用 [MIT License](LICENSE)。第三方工具和素材仍受其各自许可证约束。

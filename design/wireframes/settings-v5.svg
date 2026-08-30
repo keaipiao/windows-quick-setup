@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Windows Quick Setup 系统设置页 SVG 线框 v5</title>
+  <desc id="desc">P02 系统设置页灰阶线框 v5：主分组与设置卡片全部纵向排列，避免左右卡片高度不一致；托盘图标合并为一个用户选项，内部统一处理现有和以后新注册的图标；控件显示实时读取值，页面顶部统一处理应用更改与撤销修改。</desc>
+
+  <style>
+    .window { fill: #f7f7f7; stroke: #858585; stroke-width: 1.5; }
+    .surface { fill: #ffffff; stroke: #b7b7b7; stroke-width: 1.2; }
+    .surface-muted { fill: #eeeeee; stroke: #b7b7b7; stroke-width: 1.2; }
+    .line { stroke: #b7b7b7; stroke-width: 1; }
+    .line-strong { stroke: #858585; stroke-width: 1.2; }
+    .dash { fill: none; stroke: #969696; stroke-width: 1; stroke-dasharray: 5 4; }
+    .micro { fill: #686868; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body { fill: #202020; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body-strong { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .section { fill: #202020; font: 600 16px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .card-title { fill: #202020; font: 600 13px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .title { fill: #202020; font: 600 28px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav { fill: #292929; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav-selected { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .icon { fill: none; stroke: #575757; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .control { fill: #f4f4f4; stroke: #a8a8a8; stroke-width: 1; }
+    .control-label { fill: #292929; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .control-muted { fill: #686868; font: 11px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .annotation { fill: #777777; font: 11px "Segoe UI", "Microsoft YaHei", sans-serif; letter-spacing: .2px; }
+    .toggle-track { fill: #d6d6d6; stroke: #929292; stroke-width: 1; }
+    .toggle-knob { fill: #ffffff; stroke: #777777; stroke-width: 1; }
+    .button-disabled { fill: #e3e3e3; stroke: #c3c3c3; stroke-width: 1; }
+    .button-disabled-label { fill: #8a8a8a; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .brand-mark { fill: #e9e9e9; stroke: #858585; stroke-width: 1.2; }
+    .brand-pane { fill: #d2d2d2; stroke: #6d6d6d; stroke-width: 1; }
+    .brand-orbit { fill: none; stroke: #8c8c8c; stroke-width: 1.1; stroke-dasharray: 2.5 2; }
+    .brand-dot { fill: #7b7b7b; }
+    .illustration-zone { fill: #ececec; stroke: #969696; stroke-width: 1; stroke-dasharray: 5 4; }
+    .illustration-wash { fill: #dedede; stroke: #a5a5a5; stroke-width: 1; }
+    .illustration-line { fill: none; stroke: #7f7f7f; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+    .utility-chip { fill: #f4f4f4; fill-opacity: .84; stroke: #a9a9a9; stroke-width: 1; }
+  </style>
+
+  <defs>
+    <symbol id="soft-material-mark" viewBox="0 0 32 32" aria-label="Soft Material 品牌标记">
+      <rect x="1" y="1" width="30" height="30" rx="9" class="brand-mark"/>
+      <rect x="7" y="7" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="17" y="7" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="7" y="17" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="17" y="17" width="8" height="8" rx="2" class="brand-pane"/>
+      <path d="M5 25c5 5 16 5 22-1" class="brand-orbit"/>
+      <circle cx="26" cy="23" r="2" class="brand-dot"/>
+    </symbol>
+  </defs>
+
+  <!-- Shared P01 v6 application shell. -->
+  <rect x="20" y="20" width="1400" height="920" rx="18" class="window"/>
+  <rect x="20" y="20" width="1400" height="56" rx="18" fill="#fafafa"/>
+  <path d="M20 76H1420" class="line-strong"/>
+  <use href="#soft-material-mark" x="46" y="36" width="24" height="24"/>
+  <text x="80" y="52" class="body-strong">Windows Quick Setup</text>
+  <text x="1324" y="52" class="body">—</text>
+  <rect x="1356" y="39" width="14" height="14" class="dash"/>
+  <path d="M1392 40l14 14M1406 40l-14 14" class="icon"/>
+
+  <!-- Sidebar. -->
+  <rect x="20" y="76" width="240" height="864" fill="#f0f0f0"/>
+  <path d="M260 76V940" class="line-strong"/>
+  <path d="M59 128l8-7 8 7v12H59zM63 140v-7h8v7" class="icon"/>
+  <text x="91" y="141" class="nav">概览</text>
+  <rect x="36" y="176" width="192" height="48" rx="8" class="surface-muted"/>
+  <rect x="36" y="176" width="4" height="48" rx="2" fill="#404040"/>
+  <path d="M59 194h16M59 199h16M59 204h10" class="icon"/>
+  <text x="91" y="204" class="nav-selected">系统设置</text>
+  <path d="M59 264a9 9 0 1 0 9-9v5l-4-4M68 264h5" class="icon"/>
+  <text x="91" y="275" class="nav">恢复快照</text>
+  <rect x="20" y="340" width="240" height="600" class="illustration-zone"/>
+  <path d="M44 749l34-76 31 31 31-69 82 114H44z" class="illustration-wash"/>
+  <path d="M53 738l27-55 28 28 30-65 66 92H53z" class="illustration-line"/>
+  <rect x="105" y="610" width="50" height="78" rx="7" class="illustration-wash"/>
+  <path d="M116 626h28v20h-28zM116 652h28v20h-28z" class="illustration-line"/>
+  <path d="M95 648c-19-28-18-53 0-70M161 646c21-24 26-45 18-67" class="illustration-line"/>
+  <path d="M80 575c-18-8-26-21-23-37 16 3 27 15 23 37zM181 579c15-8 25-20 26-35-17 1-27 13-26 35z" class="illustration-wash"/>
+  <circle cx="88" cy="523" r="7" class="illustration-wash"/>
+  <circle cx="190" cy="714" r="10" class="illustration-wash"/>
+  <rect x="43" y="790" width="174" height="44" rx="22" class="utility-chip"/>
+  <path d="M59 812a9 9 0 1 1 18 0M61 812h14M68 808v8" class="icon"/>
+  <text x="88" y="817" class="nav">帮助与反馈</text>
+  <rect x="68" y="850" width="149" height="44" rx="22" class="utility-chip"/>
+  <circle cx="85" cy="872" r="9" class="icon"/>
+  <path d="M85 866v6M85 876v1" class="icon"/>
+  <text x="106" y="877" class="nav">关于</text>
+
+  <!-- Page header and page-level draft actions. -->
+  <text x="304" y="130" class="title">系统设置</text>
+  <text x="304" y="157" class="micro">每个控件对应一个独立用户决策；控件中的选项就是当前读取值</text>
+  <text x="304" y="181" class="micro">修改任意选项后，页面顶部启用“应用更改”和“撤销修改”，应用时生成恢复快照</text>
+  <rect x="1090" y="111" width="140" height="38" rx="8" class="surface"/>
+  <path d="M1110 124v12M1104 130h12" class="icon"/>
+  <text x="1130" y="135" class="body">重新读取</text>
+  <rect x="1240" y="111" width="134" height="38" rx="8" class="button-disabled"/>
+  <text x="1257" y="135" class="button-disabled-label">应用更改</text>
+
+  <!-- One-column vertical setting flow. -->
+  <rect x="1312" y="232" width="6" height="650" rx="3" fill="#dedede"/>
+  <rect x="1312" y="232" width="6" height="286" rx="3" fill="#a8a8a8"/>
+  <text x="304" y="216" class="section">外观与导航</text>
+  <text x="474" y="216" class="micro">纵向分组，卡片高度独立，不依赖左右栏对齐</text>
+
+  <!-- Appearance card: menu, tray, taskbar and Alt+Tab all remain explicit. -->
+  <rect x="304" y="232" width="990" height="350" rx="14" class="surface"/>
+  <text x="328" y="256" class="card-title">菜单、托盘与任务栏</text>
+  <path d="M326 268H1272" class="line"/>
+  <path d="M338 281h20v15h-20zM338 296h20M343 305h10" class="icon"/>
+  <text x="382" y="293" class="body-strong">右键菜单</text>
+  <text x="382" y="312" class="micro">显示完整菜单或精简菜单</text>
+  <rect x="1020" y="278" width="240" height="32" rx="8" class="control"/>
+  <text x="1036" y="299" class="control-label">精简菜单</text>
+  <path d="M1240 291l5 5 5-5" class="icon"/>
+  <path d="M326 326H1272" class="line"/>
+  <circle cx="348" cy="348" r="10" class="icon"/>
+  <circle cx="348" cy="348" r="3" class="icon"/>
+  <path d="M348 332v-5M348 364v-5M332 348h-5M369 348h-5" class="icon"/>
+  <text x="382" y="345" class="body-strong">托盘图标</text>
+  <text x="382" y="364" class="micro">现有及以后新注册的图标全部显示在任务栏主区域</text>
+  <text x="1130" y="350" class="control-muted">全部显示</text>
+  <rect x="1200" y="337" width="42" height="22" rx="11" class="toggle-track"/>
+  <circle cx="1212" cy="348" r="8" class="toggle-knob"/>
+  <path d="M326 382H1272" class="line"/>
+  <path d="M338 396h20v13h-20zM342 392h12M342 413h12" class="icon"/>
+  <text x="382" y="408" class="body-strong">开始按钮位置</text>
+  <rect x="1020" y="391" width="240" height="32" rx="8" class="control"/>
+  <text x="1036" y="412" class="control-label">居中</text>
+  <path d="M1240 404l5 5 5-5" class="icon"/>
+  <path d="M326 439H1272" class="line"/>
+  <path d="M338 451h16M338 456h12M338 461h7" class="icon"/>
+  <text x="382" y="461" class="body-strong">搜索</text>
+  <rect x="1020" y="445" width="240" height="32" rx="8" class="control"/>
+  <text x="1036" y="466" class="control-label">显示搜索框</text>
+  <path d="M1240 458l5 5 5-5" class="icon"/>
+  <path d="M326 493H1272" class="line"/>
+  <path d="M338 506h20M338 511h20M338 516h13" class="icon"/>
+  <text x="382" y="515" class="body-strong">任务视图</text>
+  <rect x="1040" y="501" width="42" height="22" rx="11" class="toggle-track"/>
+  <circle cx="1052" cy="512" r="8" class="toggle-knob"/>
+  <text x="1120" y="515" class="body-strong">小组件</text>
+  <rect x="1200" y="501" width="42" height="22" rx="11" class="toggle-track"/>
+  <circle cx="1212" cy="512" r="8" class="toggle-knob"/>
+  <path d="M326 545H1272" class="line"/>
+  <path d="M338 555h20v15h-20zM341 551h14M343 574h10" class="icon"/>
+  <text x="382" y="567" class="body-strong">Alt+Tab Edge 标签</text>
+  <rect x="1020" y="550" width="240" height="32" rx="8" class="control"/>
+  <text x="1036" y="571" class="control-label">仅显示 Edge 窗口</text>
+  <path d="M1240 563l5 5 5-5" class="icon"/>
+
+  <!-- Policy group: one full-width card, still one control per user decision. -->
+  <text x="304" y="610" class="section">系统策略</text>
+  <text x="414" y="610" class="micro">自动更新、暂停参数和权限级别分别编辑</text>
+  <rect x="304" y="626" width="990" height="252" rx="14" class="surface"/>
+  <text x="328" y="650" class="card-title">Windows Update</text>
+  <circle cx="435" cy="645" r="7" class="dash"/>
+  <text x="435" y="649" text-anchor="middle" class="annotation">i</text>
+  <path d="M326 662H1272" class="line"/>
+  <path d="M338 675a10 10 0 1 0 18 7M338 681h-6v-6M358 682a10 10 0 1 0-18-7M358 676h6v6" class="icon"/>
+  <text x="382" y="682" class="body-strong">自动更新</text>
+  <text x="382" y="701" class="micro">允许 Windows 自动下载并安装更新</text>
+  <rect x="1200" y="669" width="42" height="22" rx="11" class="toggle-track"/>
+  <circle cx="1212" cy="680" r="8" class="toggle-knob"/>
+  <path d="M326 714H1272" class="line"/>
+  <text x="338" y="735" class="body-strong">暂停更新</text>
+  <text x="338" y="754" class="micro">开启后使用下方独立截止日期</text>
+  <rect x="1200" y="721" width="42" height="22" rx="11" class="toggle-track"/>
+  <circle cx="1212" cy="732" r="8" class="toggle-knob"/>
+  <path d="M326 767H1272" class="line"/>
+  <text x="338" y="788" class="body-strong">暂停截止日期</text>
+  <rect x="1080" y="769" width="180" height="28" rx="7" class="control"/>
+  <text x="1094" y="788" class="control-label">未设置</text>
+  <path d="M1238 779v9M1233 784h10" class="icon"/>
+  <path d="M326 811H1272" class="line"/>
+  <rect x="338" y="824" width="20" height="17" rx="3" class="dash"/>
+  <path d="M343 824v-5a5 5 0 0 1 10 0v5M348 832v4" class="icon"/>
+  <text x="382" y="836" class="body-strong">UAC 通知级别</text>
+  <text x="382" y="855" class="micro">应用启动或安装时的提示级别</text>
+  <rect x="1020" y="819" width="240" height="32" rx="8" class="control"/>
+  <text x="1036" y="840" class="control-label">通知</text>
+  <path d="M1240 832l5 5 5-5" class="icon"/>
+
+  <!-- Lower content continues in the same vertical scroll: power/time cards. -->
+  <text x="304" y="920" class="annotation">继续向下滚动：电源模式、屏幕关闭、睡眠、休眠和任务栏秒钟仍按独立控件纵向排列</text>
+</svg>

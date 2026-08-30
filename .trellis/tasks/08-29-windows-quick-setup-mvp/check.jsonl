@@ -1,0 +1,7 @@
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "检查 provider 的错误、部分成功、验证失败和恢复失败是否可诊断且不静默。"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "检查系统设置实现是否具备版本检测、读回验证、失败结果、快照和手动恢复测试。"}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "检查 UI 是否遵循系统风格、风险分级、键盘可达和一致的操作反馈。"}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "检查当前状态、目标状态、快照和异步应用结果是否经过统一状态流。"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "检查主题、缩放、高对比度、焦点、reduced motion 和 UI 自动化覆盖。"}
+{"file": ".trellis/spec/guides/cross-layer-thinking-guide.md", "reason": "检查从系统读取到 UI 展示、应用、验证和恢复的跨层契约闭环。"}
+{"file": ".trellis/tasks/08-29-windows-quick-setup-mvp/research.md", "reason": "核对实现是否遵守官方优先、实验性标记和版本化验证的研究结论。"}

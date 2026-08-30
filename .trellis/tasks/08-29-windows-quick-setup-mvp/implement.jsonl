@@ -1,0 +1,12 @@
+{"file": ".trellis/spec/backend/directory-structure.md", "reason": "约束 Rust 设置引擎、系统适配层、权限代理和 TrayAgent 的目录边界。"}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "定义系统设置读取失败、权限拒绝、部分应用、验证失败和手动恢复失败的错误契约。"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "约束 provider 的可测试性、版本兼容、失败结果、快照和手动恢复质量。"}
+{"file": ".trellis/spec/backend/logging-guidelines.md", "reason": "约束系统设置操作的审计日志、敏感信息和故障诊断输出。"}
+{"file": ".trellis/spec/frontend/directory-structure.md", "reason": "约束 Tauri 前端页面、组件、stores 和 IPC 适配层的边界。"}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "约束 Fluent 风格、设置卡片、状态标签、确认对话框和可访问组件。"}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "约束当前状态、目标状态、应用进度和快照数据的共享状态流。"}
+{"file": ".trellis/spec/frontend/type-safety.md", "reason": "确保 Rust/TypeScript 设置合同、状态枚举和错误数据不靠前端类型断言兜底。"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "约束 UI 可访问性、响应式、主题、高 DPI 和测试质量。"}
+{"file": ".trellis/spec/guides/cross-layer-thinking-guide.md", "reason": "建立 provider、IPC 合同、快照和 UI 状态之间的端到端数据流。"}
+{"file": ".trellis/spec/guides/code-reuse-thinking-guide.md", "reason": "复用统一 provider、快照、权限和通知能力，避免每项设置重复实现。"}
+{"file": ".trellis/tasks/08-29-windows-quick-setup-mvp/research.md", "reason": "提供首版九个设置组、官方优先路径、实验性边界和 Tauri/UI 选型依据。"}

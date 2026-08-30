@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Windows Quick Setup 恢复 Windows 默认确认线框 v1</title>
+  <desc id="desc">P03 恢复 Windows 默认确认灰阶线框：在恢复页上显示不可操作的确认层，说明将受支持的设置恢复为当前 Windows 版本默认行为，执行前保存当前状态并支持撤销。</desc>
+
+  <style>
+    .window { fill: #f7f7f7; stroke: #858585; stroke-width: 1.5; }
+    .surface { fill: #ffffff; stroke: #b7b7b7; stroke-width: 1.2; }
+    .surface-muted { fill: #eeeeee; stroke: #b7b7b7; stroke-width: 1.2; }
+    .line { stroke: #b7b7b7; stroke-width: 1; }
+    .line-strong { stroke: #858585; stroke-width: 1.2; }
+    .dash { fill: none; stroke: #969696; stroke-width: 1; stroke-dasharray: 5 4; }
+    .micro { fill: #686868; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body { fill: #202020; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body-strong { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .title { fill: #202020; font: 600 28px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .section { fill: #202020; font: 600 16px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .card-title { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav { fill: #292929; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav-selected { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .icon { fill: none; stroke: #575757; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .annotation { fill: #777777; font: 11px "Segoe UI", "Microsoft YaHei", sans-serif; letter-spacing: .2px; }
+    .tag { fill: #e8e8e8; stroke: #a8a8a8; stroke-width: 1; }
+    .tag-label { fill: #4b4b4b; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .button-secondary { fill: #f4f4f4; stroke: #888888; stroke-width: 1; }
+    .button-secondary-label { fill: #292929; font: 600 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .button-primary { fill: #5b5b5b; stroke: #4b4b4b; stroke-width: 1; }
+    .button-primary-label { fill: #ffffff; font: 600 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .brand-mark { fill: #e9e9e9; stroke: #858585; stroke-width: 1.2; }
+    .brand-pane { fill: #d2d2d2; stroke: #6d6d6d; stroke-width: 1; }
+    .brand-orbit { fill: none; stroke: #8c8c8c; stroke-width: 1.1; stroke-dasharray: 2.5 2; }
+    .brand-dot { fill: #7b7b7b; }
+    .illustration-zone { fill: #ececec; stroke: #969696; stroke-width: 1; stroke-dasharray: 5 4; }
+    .illustration-wash { fill: #dedede; stroke: #a5a5a5; stroke-width: 1; }
+    .illustration-line { fill: none; stroke: #7f7f7f; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+    .utility-chip { fill: #f4f4f4; fill-opacity: .84; stroke: #a9a9a9; stroke-width: 1; }
+    .modal-mask { fill: #202020; fill-opacity: .25; }
+    .modal-surface { fill: #fafafa; stroke: #858585; stroke-width: 1.2; }
+    .modal-icon-surface { fill: #e5e5e5; stroke: #858585; stroke-width: 1; }
+    .modal-title { fill: #202020; font: 600 18px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .modal-body { fill: #292929; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .modal-detail { fill: #686868; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .modal-divider { stroke: #b7b7b7; stroke-width: 1; }
+    .modal-warning { fill: #eeeeee; stroke: #b7b7b7; stroke-width: 1; }
+    .modal-warning-icon { fill: #dedede; stroke: #858585; stroke-width: 1; }
+    .modal-warning-mark { fill: #4b4b4b; font: 600 13px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .modal-action { fill: #f4f4f4; stroke: #888888; stroke-width: 1; }
+    .modal-action-label { fill: #292929; font: 600 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .modal-action-primary { fill: #5b5b5b; stroke: #4b4b4b; stroke-width: 1; }
+    .modal-action-primary-label { fill: #ffffff; font: 600 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+  </style>
+
+  <defs>
+    <symbol id="soft-material-mark" viewBox="0 0 32 32" aria-label="Soft Material 品牌标记">
+      <rect x="1" y="1" width="30" height="30" rx="9" class="brand-mark"/>
+      <rect x="7" y="7" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="17" y="7" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="7" y="17" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="17" y="17" width="8" height="8" rx="2" class="brand-pane"/>
+      <path d="M5 25c5 5 16 5 22-1" class="brand-orbit"/>
+      <circle cx="26" cy="23" r="2" class="brand-dot"/>
+    </symbol>
+  </defs>
+
+  <!-- Shared P01 v6 application shell. -->
+  <rect x="20" y="20" width="1400" height="920" rx="18" class="window"/>
+  <rect x="20" y="20" width="1400" height="56" rx="18" fill="#fafafa"/>
+  <path d="M20 76H1420" class="line-strong"/>
+  <use href="#soft-material-mark" x="46" y="36" width="24" height="24"/>
+  <text x="80" y="52" class="body-strong">Windows Quick Setup</text>
+  <text x="1324" y="52" class="body">—</text>
+  <rect x="1356" y="39" width="14" height="14" class="dash"/>
+  <path d="M1392 40l14 14M1406 40l-14 14" class="icon"/>
+
+  <!-- Sidebar. -->
+  <rect x="20" y="76" width="240" height="864" fill="#f0f0f0"/>
+  <path d="M260 76V940" class="line-strong"/>
+  <path d="M59 128l8-7 8 7v12H59zM63 140v-7h8v7" class="icon"/>
+  <text x="91" y="141" class="nav">概览</text>
+  <path d="M59 194h16M59 199h16M59 204h10" class="icon"/>
+  <text x="91" y="204" class="nav">系统设置</text>
+  <rect x="36" y="240" width="192" height="48" rx="8" class="surface-muted"/>
+  <rect x="36" y="240" width="4" height="48" rx="2" fill="#404040"/>
+  <path d="M59 264a9 9 0 1 0 9-9v5l-4-4M68 264h5" class="icon"/>
+  <text x="91" y="275" class="nav-selected">恢复快照</text>
+
+  <!-- Shared grayscale illustration placeholder; final material comes from P01 v6. -->
+  <rect x="20" y="340" width="240" height="600" rx="0" class="illustration-zone"/>
+  <path d="M44 749l34-76 31 31 31-69 82 114H44z" class="illustration-wash"/>
+  <path d="M53 738l27-55 28 28 30-65 66 92H53z" class="illustration-line"/>
+  <rect x="105" y="610" width="50" height="78" rx="7" class="illustration-wash"/>
+  <path d="M116 626h28v20h-28zM116 652h28v20h-28z" class="illustration-line"/>
+  <path d="M95 648c-19-28-18-53 0-70M161 646c21-24 26-45 18-67" class="illustration-line"/>
+  <path d="M80 575c-18-8-26-21-23-37 16 3 27 15 23 37zM181 579c15-8 25-20 26-35-17 1-27 13-26 35z" class="illustration-wash"/>
+  <circle cx="88" cy="523" r="7" class="illustration-wash"/>
+  <circle cx="190" cy="714" r="10" class="illustration-wash"/>
+  <rect x="43" y="790" width="174" height="44" rx="22" class="utility-chip"/>
+  <path d="M59 812a9 9 0 1 1 18 0M61 812h14M68 808v8" class="icon"/>
+  <text x="88" y="817" class="nav">帮助与反馈</text>
+  <rect x="68" y="850" width="149" height="44" rx="22" class="utility-chip"/>
+  <circle cx="85" cy="872" r="9" class="icon"/>
+  <path d="M85 866v6M85 876v1" class="icon"/>
+  <text x="106" y="877" class="nav">关于</text>
+
+  <!-- Fixed page header. -->
+  <text x="304" y="130" class="title">恢复快照</text>
+  <text x="304" y="157" class="micro">回到某次操作前的状态，或恢复到 Windows 默认行为</text>
+
+  <!-- Scrollbar belongs to the recovery content list only. -->
+  <rect x="1312" y="216" width="7" height="710" rx="3.5" fill="#dedede"/>
+  <rect x="1312" y="216" width="7" height="372" rx="3.5" fill="#9e9e9e"/>
+
+  <!-- Restore Windows default path behind the confirmation layer. -->
+  <text x="304" y="216" class="section">恢复系统</text>
+  <rect x="304" y="232" width="990" height="112" rx="14" class="surface-muted"/>
+  <rect x="304" y="232" width="4" height="112" rx="2" fill="#777777"/>
+  <path d="M371 276a15 15 0 1 1-5-11" class="icon"/>
+  <path d="M366 258v7h7" class="icon"/>
+  <text x="382" y="267" class="card-title">恢复 Windows 默认</text>
+  <circle cx="548" cy="262" r="7" class="dash"/>
+  <text x="548" y="266" text-anchor="middle" class="annotation">!</text>
+  <text x="382" y="289" class="micro">恢复为当前 Windows 版本的默认行为</text>
+  <text x="382" y="309" class="micro">执行前会保留当前状态，完成后可撤销本次恢复</text>
+  <rect x="1080" y="270" width="180" height="36" rx="8" class="button-secondary"/>
+  <text x="1094" y="293" class="button-secondary-label">恢复 Windows 默认</text>
+
+  <!-- Snapshot list behind the confirmation layer. -->
+  <text x="304" y="392" class="section">可恢复快照</text>
+  <rect x="304" y="408" width="990" height="96" rx="12" class="surface"/>
+  <rect x="336" y="430" width="44" height="50" rx="7" class="surface-muted"/>
+  <path d="M347 441h22v27h-22zM352 436h12M352 447h12M352 455h12" class="icon"/>
+  <circle cx="369" cy="467" r="6" class="surface-muted"/>
+  <path d="M366 467l2 2 4-5" class="icon"/>
+  <text x="404" y="441" class="body-strong">今天 10:24</text>
+  <text x="404" y="464" class="micro">应用更改前 · 9 个设置 · 所有项目已完成</text>
+  <rect x="900" y="444" width="78" height="24" rx="12" class="tag"/>
+  <text x="917" y="460" class="tag-label">已完成</text>
+  <rect x="1080" y="440" width="180" height="32" rx="8" class="button-primary"/>
+  <text x="1121" y="461" class="button-primary-label">恢复此快照</text>
+
+  <rect x="304" y="516" width="990" height="96" rx="12" class="surface"/>
+  <rect x="336" y="538" width="44" height="50" rx="7" class="surface-muted"/>
+  <path d="M347 549h22v27h-22zM352 544h12M352 555h12M352 563h12" class="icon"/>
+  <circle cx="369" cy="575" r="6" class="surface-muted"/>
+  <path d="M366 575l2 2 4-5" class="icon"/>
+  <text x="404" y="549" class="body-strong">昨天 18:42</text>
+  <text x="404" y="572" class="micro">应用更改前 · 14 个设置 · 所有项目已完成</text>
+  <rect x="900" y="552" width="78" height="24" rx="12" class="tag"/>
+  <text x="917" y="568" class="tag-label">已完成</text>
+  <rect x="1080" y="548" width="180" height="32" rx="8" class="button-primary"/>
+  <text x="1121" y="569" class="button-primary-label">恢复此快照</text>
+
+  <rect x="304" y="624" width="990" height="96" rx="12" class="surface"/>
+  <rect x="336" y="646" width="44" height="50" rx="7" class="surface-muted"/>
+  <path d="M347 657h22v27h-22zM352 652h12M352 663h12M352 671h12" class="icon"/>
+  <circle cx="369" cy="683" r="6" class="surface-muted"/>
+  <path d="M366 683l2 2 4-5" class="icon"/>
+  <text x="404" y="657" class="body-strong">8 月 28 日 15:06</text>
+  <text x="404" y="680" class="micro">应用更改前 · 1 个设置 · 已保存</text>
+  <rect x="900" y="660" width="78" height="24" rx="12" class="tag"/>
+  <text x="917" y="676" class="tag-label">已完成</text>
+  <rect x="1080" y="656" width="180" height="32" rx="8" class="button-primary"/>
+  <text x="1121" y="677" class="button-primary-label">恢复此快照</text>
+
+  <rect x="304" y="732" width="990" height="96" rx="12" class="surface"/>
+  <rect x="336" y="754" width="44" height="50" rx="7" class="surface-muted"/>
+  <path d="M347 765h22v27h-22zM352 760h12M352 771h12M352 779h12" class="icon"/>
+  <circle cx="369" cy="791" r="6" class="surface-muted"/>
+  <path d="M366 791l2 2 4-5" class="icon"/>
+  <text x="404" y="765" class="body-strong">8 月 27 日 09:18</text>
+  <text x="404" y="788" class="micro">应用更改前 · 4 个设置 · 所有项目已完成</text>
+  <rect x="900" y="768" width="78" height="24" rx="12" class="tag"/>
+  <text x="917" y="784" class="tag-label">已完成</text>
+  <rect x="1080" y="764" width="180" height="32" rx="8" class="button-primary"/>
+  <text x="1121" y="785" class="button-primary-label">恢复此快照</text>
+
+  <rect x="304" y="840" width="990" height="96" rx="12" class="surface"/>
+  <rect x="336" y="862" width="44" height="50" rx="7" class="surface-muted"/>
+  <path d="M347 873h22v27h-22zM352 868h12M352 879h12M352 887h12" class="icon"/>
+  <circle cx="369" cy="899" r="6" class="surface-muted"/>
+  <path d="M366 899l2 2 4-5" class="icon"/>
+  <text x="404" y="873" class="body-strong">8 月 26 日 21:07</text>
+  <text x="404" y="896" class="micro">应用更改前 · 3 个设置 · 所有项目已完成</text>
+  <rect x="900" y="876" width="78" height="24" rx="12" class="tag"/>
+  <text x="917" y="892" class="tag-label">已完成</text>
+  <rect x="1080" y="872" width="180" height="32" rx="8" class="button-primary"/>
+  <text x="1121" y="893" class="button-primary-label">恢复此快照</text>
+
+  <!-- Modal confirmation for the independent Windows-default path. -->
+  <rect x="20" y="76" width="1400" height="864" class="modal-mask"/>
+  <rect x="470" y="284" width="700" height="372" rx="14" class="modal-surface"/>
+  <circle cx="526" cy="342" r="24" class="modal-icon-surface"/>
+  <path d="M535 344a10 10 0 1 1-4-8" class="icon"/>
+  <path d="M531 333v5h5" class="icon"/>
+  <text x="570" y="349" class="modal-title">恢复 Windows 默认？</text>
+  <path d="M510 382H1130" class="modal-divider"/>
+  <text x="510" y="418" class="modal-body">将受支持的设置恢复为当前 Windows 版本的默认行为。</text>
+  <rect x="510" y="442" width="620" height="70" rx="10" class="modal-warning"/>
+  <circle cx="548" cy="477" r="16" class="modal-warning-icon"/>
+  <text x="548" y="482" text-anchor="middle" class="modal-warning-mark">!</text>
+  <text x="580" y="472" class="body-strong">当前已配置的相关设置会被覆盖</text>
+  <text x="580" y="493" class="modal-detail">恢复前会保存当前状态，完成后可撤销本次恢复。</text>
+  <text x="510" y="550" class="modal-body">确认后将进入恢复与验证流程，页面会显示实际结果。</text>
+  <rect x="874" y="598" width="106" height="36" rx="8" class="modal-action"/>
+  <text x="906" y="621" class="modal-action-label">取消</text>
+  <rect x="992" y="598" width="138" height="36" rx="8" class="modal-action-primary"/>
+  <text x="1010" y="621" class="modal-action-primary-label">确认恢复默认</text>
+</svg>

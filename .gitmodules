@@ -1,0 +1,3 @@
+[submodule ".tools/image-to-slice"]
+	path = .tools/image-to-slice
+	url = https://github.com/50kg/image-to-slice.git

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Windows Quick Setup 验证失败并自动回滚页 SVG 线框 v1（历史废弃稿）</title>
+  <desc id="desc">P04 历史废弃稿：曾尝试在验证失败后自动恢复应用前的状态。当前产品策略不自动回滚，失败后保留实际状态并引导用户从恢复快照手动恢复；本文件仅用于设计追溯。</desc>
+
+  <style>
+    .window { fill: #f7f7f7; stroke: #858585; stroke-width: 1.5; }
+    .surface { fill: #ffffff; stroke: #b7b7b7; stroke-width: 1.2; }
+    .surface-muted { fill: #eeeeee; stroke: #b7b7b7; stroke-width: 1.2; }
+    .line { stroke: #b7b7b7; stroke-width: 1; }
+    .line-strong { stroke: #858585; stroke-width: 1.2; }
+    .dash { fill: none; stroke: #969696; stroke-width: 1; stroke-dasharray: 5 4; }
+    .micro { fill: #686868; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body { fill: #202020; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body-strong { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .title { fill: #202020; font: 600 28px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .section { fill: #202020; font: 600 16px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav { fill: #292929; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav-selected { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .icon { fill: none; stroke: #575757; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-strong { fill: none; stroke: #404040; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .status-complete { fill: #dedede; stroke: #969696; stroke-width: 1; }
+    .status-progress { fill: #d3d3d3; stroke: #777777; stroke-width: 1; }
+    .status-pending { fill: #f4f4f4; stroke: #b0b0b0; stroke-width: 1; }
+    .status-rollback { fill: #eeeeee; stroke: #858585; stroke-width: 1; }
+    .status-error { fill: #eeeeee; stroke: #666666; stroke-width: 1; }
+    .status-skipped { fill: #f4f4f4; stroke: #b0b0b0; stroke-width: 1; }
+    .status-label { fill: #292929; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .progress-track { fill: #dedede; stroke: #b7b7b7; stroke-width: 1; }
+    .progress-fill { fill: #777777; }
+    .result-action { fill: #f4f4f4; stroke: #a8a8a8; stroke-width: 1; }
+    .result-action-primary { fill: #5b5b5b; stroke: #4b4b4b; stroke-width: 1; }
+    .result-action-label { fill: #292929; font: 600 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .result-action-primary-label { fill: #ffffff; font: 600 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .brand-mark { fill: #e9e9e9; stroke: #858585; stroke-width: 1.2; }
+    .brand-pane { fill: #d2d2d2; stroke: #6d6d6d; stroke-width: 1; }
+    .brand-orbit { fill: none; stroke: #8c8c8c; stroke-width: 1.1; stroke-dasharray: 2.5 2; }
+    .brand-dot { fill: #7b7b7b; }
+    .illustration-zone { fill: #ececec; stroke: #969696; stroke-width: 1; stroke-dasharray: 5 4; }
+    .illustration-wash { fill: #dedede; stroke: #a5a5a5; stroke-width: 1; }
+    .illustration-line { fill: none; stroke: #7f7f7f; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+    .utility-chip { fill: #f4f4f4; fill-opacity: .84; stroke: #a9a9a9; stroke-width: 1; }
+  </style>
+
+  <defs>
+    <symbol id="soft-material-mark" viewBox="0 0 32 32" aria-label="Soft Material 品牌标记">
+      <rect x="1" y="1" width="30" height="30" rx="9" class="brand-mark"/>
+      <rect x="7" y="7" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="17" y="7" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="7" y="17" width="8" height="8" rx="2" class="brand-pane"/>
+      <rect x="17" y="17" width="8" height="8" rx="2" class="brand-pane"/>
+      <path d="M5 25c5 5 16 5 22-1" class="brand-orbit"/>
+      <circle cx="26" cy="23" r="2" class="brand-dot"/>
+    </symbol>
+  </defs>
+
+  <!-- Shared P01 v6 application shell. -->
+  <rect x="20" y="20" width="1400" height="920" rx="18" class="window"/>
+  <rect x="20" y="20" width="1400" height="56" rx="18" fill="#fafafa"/>
+  <path d="M20 76H1420" class="line-strong"/>
+  <use href="#soft-material-mark" x="46" y="36" width="24" height="24"/>
+  <text x="80" y="52" class="body-strong">Windows Quick Setup</text>
+  <text x="1324" y="52" class="body">—</text>
+  <rect x="1356" y="39" width="14" height="14" class="dash"/>
+  <path d="M1392 40l14 14M1406 40l-14 14" class="icon"/>
+
+  <!-- Shared sidebar for the common operation flow; no navigation entry is selected. -->
+  <rect x="20" y="76" width="240" height="864" fill="#f0f0f0"/>
+  <path d="M260 76V940" class="line-strong"/>
+  <path d="M59 128l8-7 8 7v12H59zM63 140v-7h8v7" class="icon"/>
+  <text x="91" y="141" class="nav">概览</text>
+  <path d="M59 194h16M59 199h16M59 204h10" class="icon"/>
+  <text x="91" y="204" class="nav">系统设置</text>
+  <path d="M59 264a9 9 0 1 0 9-9v5l-4-4M68 264h5" class="icon"/>
+  <text x="91" y="275" class="nav">恢复快照</text>
+
+  <!-- The lower-sidebar illustration is unchanged from P01 v6; utility entries become scene-integrated 3D glass plaques in high fidelity. -->
+  <rect x="20" y="340" width="240" height="600" rx="0" class="illustration-zone"/>
+  <path d="M44 749l34-76 31 31 31-69 82 114H44z" class="illustration-wash"/>
+  <path d="M53 738l27-55 28 28 30-65 66 92H53z" class="illustration-line"/>
+  <rect x="105" y="610" width="50" height="78" rx="7" class="illustration-wash"/>
+  <path d="M116 626h28v20h-28zM116 652h28v20h-28z" class="illustration-line"/>
+  <path d="M95 648c-19-28-18-53 0-70M161 646c21-24 26-45 18-67" class="illustration-line"/>
+  <path d="M80 575c-18-8-26-21-23-37 16 3 27 15 23 37zM181 579c15-8 25-20 26-35-17 1-27 13-26 35z" class="illustration-wash"/>
+  <circle cx="88" cy="523" r="7" class="illustration-wash"/>
+  <circle cx="190" cy="714" r="10" class="illustration-wash"/>
+  <rect x="43" y="790" width="174" height="44" rx="22" class="utility-chip"/>
+  <path d="M59 812a9 9 0 1 1 18 0M61 812h14M68 808v8" class="icon"/>
+  <text x="88" y="817" class="nav">帮助与反馈</text>
+  <rect x="68" y="850" width="149" height="44" rx="22" class="utility-chip"/>
+  <circle cx="85" cy="872" r="9" class="icon"/>
+  <path d="M85 866v6M85 876v1" class="icon"/>
+  <text x="106" y="877" class="nav">关于</text>
+
+  <!-- Fixed page header; no duplicate apply or reload control here. -->
+  <text x="304" y="130" class="title">设置未能完成</text>
+  <text x="304" y="157" class="micro">验证失败，已自动恢复应用前的状态</text>
+
+  <!-- Scrollbar belongs to the application detail list only. -->
+  <rect x="1312" y="216" width="7" height="710" rx="3.5" fill="#dedede"/>
+  <rect x="1312" y="216" width="7" height="388" rx="3.5" fill="#9e9e9e"/>
+
+  <!-- Result feedback replaces the progress card after validation failure and rollback. -->
+  <text x="304" y="216" class="section">结果反馈</text>
+  <rect x="304" y="232" width="990" height="156" rx="14" class="surface"/>
+  <circle cx="356" cy="285" r="28" class="surface-muted"/>
+  <path d="M346 275l20 20M366 275l-20 20" class="icon-strong"/>
+  <text x="404" y="271" class="body-strong">设置未能完成</text>
+  <text x="404" y="294" class="body">验证失败，已自动恢复应用前的状态</text>
+  <path d="M404 320H1254" class="line"/>
+  <text x="404" y="348" class="body">自动回滚已完成</text>
+  <text x="404" y="370" class="micro">可以返回设置页调整后重试，或查看恢复快照</text>
+  <rect x="956" y="337" width="132" height="32" rx="8" class="result-action"/>
+  <text x="978" y="358" class="result-action-label">查看恢复快照</text>
+  <rect x="1100" y="337" width="154" height="32" rx="8" class="result-action-primary"/>
+  <text x="1151" y="358" class="result-action-primary-label">返回设置</text>
+
+  <!-- Operation record uses one shared row template for the saved snapshot and settings. -->
+  <text x="304" y="410" class="section">操作记录</text>
+  <rect x="304" y="426" width="990" height="540" rx="12" class="surface"/>
+
+  <!-- Saved snapshot row: same alignment and completion treatment as every setting row. -->
+  <path d="M337 443h18v22h-18zM341 439h10M341 448h10M341 455h10" class="icon"/>
+  <circle cx="356" cy="460" r="7" class="surface-muted"/>
+  <path d="M353 460l2 2 4-5" class="icon"/>
+  <text x="382" y="464" class="body">快照已保存 · 已用于恢复应用前的状态</text>
+  <circle cx="1044" cy="460" r="8" class="icon"/>
+  <path d="M1040 460l3 3 6-7" class="icon"/>
+  <rect x="1080" y="444" width="180" height="32" rx="8" class="status-complete"/>
+  <text x="1141" y="465" class="status-label">已完成</text>
+  <path d="M326 486H1272" class="line"/>
+
+  <g transform="translate(0 32)">
+  <!-- Rolled back: context-menu behavior. -->
+  <path d="M337 473h23v22h-23zM337 479h23M342 484h13M342 490h9" class="icon"/>
+  <text x="382" y="488" class="body">右键菜单显示方式</text>
+  <circle cx="1044" cy="488" r="8" class="icon"/>
+  <path d="M1044 483a5 5 0 1 1-4 8M1040 491h-3v-3" class="icon"/>
+  <rect x="1080" y="472" width="180" height="32" rx="8" class="status-rollback"/>
+  <text x="1141" y="493" class="status-label">已回滚</text>
+  <path d="M326 514H1272" class="line"/>
+
+  <!-- Rolled back: tray icons. -->
+  <path d="M338 544h18" class="icon"/>
+  <rect x="340" y="529" width="4" height="5" rx="1" class="icon"/>
+  <circle cx="348" cy="531" r="2" class="icon"/>
+  <rect x="352" y="529" width="4" height="5" rx="1" class="icon"/>
+  <path d="M345 521l3 3 3-3" class="icon"/>
+  <text x="382" y="548" class="body">托盘图标</text>
+  <circle cx="1044" cy="548" r="8" class="icon"/>
+  <path d="M1044 543a5 5 0 1 1-4 8M1040 551h-3v-3" class="icon"/>
+  <rect x="1080" y="532" width="180" height="32" rx="8" class="status-rollback"/>
+  <text x="1141" y="553" class="status-label">已回滚</text>
+  <path d="M326 574H1272" class="line"/>
+
+  <!-- Rolled back: start-button position. -->
+  <rect x="337" y="591" width="10" height="10" class="icon"/>
+  <rect x="350" y="591" width="10" height="10" class="icon"/>
+  <rect x="337" y="604" width="10" height="10" class="icon"/>
+  <rect x="350" y="604" width="10" height="10" class="icon"/>
+  <text x="382" y="608" class="body">开始按钮位置</text>
+  <circle cx="1044" cy="608" r="8" class="icon"/>
+  <path d="M1044 603a5 5 0 1 1-4 8M1040 611h-3v-3" class="icon"/>
+  <rect x="1080" y="592" width="180" height="32" rx="8" class="status-rollback"/>
+  <text x="1141" y="613" class="status-label">已回滚</text>
+  <path d="M326 634H1272" class="line"/>
+
+  <!-- Validation failed: search. -->
+  <circle cx="347" cy="660" r="8" class="icon"/>
+  <path d="M353 666l7 7M338 650h14" class="icon"/>
+  <text x="382" y="668" class="body">搜索显示方式</text>
+  <path d="M1044 657l7 13h-14z" class="icon"/>
+  <path d="M1044 662v4M1044 669v1" class="icon"/>
+  <rect x="1080" y="652" width="180" height="32" rx="8" class="status-error"/>
+  <text x="1124" y="673" class="status-label">验证失败</text>
+  <path d="M326 694H1272" class="line"/>
+
+  <!-- Not executed: task view. -->
+  <rect x="338" y="714" width="16" height="12" rx="2" class="icon"/>
+  <rect x="343" y="720" width="16" height="12" rx="2" class="icon"/>
+  <text x="382" y="728" class="body">任务视图按钮</text>
+  <circle cx="1044" cy="728" r="8" class="dash"/>
+  <rect x="1080" y="712" width="180" height="32" rx="8" class="status-skipped"/>
+  <text x="1134" y="733" class="status-label">未执行</text>
+  <path d="M326 754H1272" class="line"/>
+
+  <!-- Not executed: widgets. -->
+  <rect x="338" y="771" width="12" height="8" rx="1" class="icon"/>
+  <rect x="352" y="771" width="6" height="8" rx="1" class="icon"/>
+  <rect x="338" y="783" width="6" height="9" rx="1" class="icon"/>
+  <rect x="346" y="783" width="12" height="9" rx="1" class="icon"/>
+  <text x="382" y="788" class="body">小组件按钮</text>
+  <circle cx="1044" cy="788" r="8" class="dash"/>
+  <rect x="1080" y="772" width="180" height="32" rx="8" class="status-skipped"/>
+  <text x="1134" y="793" class="status-label">未执行</text>
+  <path d="M326 814H1272" class="line"/>
+
+  <!-- Not executed: Edge Alt+Tab. -->
+  <path d="M338 832h20v14h-20zM338 832l3-5h17v5M342 838h12" class="icon"/>
+  <text x="382" y="848" class="body">Alt+Tab Edge 标签</text>
+  <circle cx="1044" cy="848" r="8" class="dash"/>
+  <rect x="1080" y="832" width="180" height="32" rx="8" class="status-skipped"/>
+  <text x="1134" y="853" class="status-label">未执行</text>
+  <path d="M326 874H1272" class="line"/>
+
+  <!-- Not executed: Windows Update, with more items continuing below the viewport. -->
+  <path d="M338 898a10 10 0 1 0 18 7M338 904h-6v-6M358 905a10 10 0 1 0-18-7M358 899h6v6" class="icon"/>
+  <text x="382" y="908" class="body">Windows Update</text>
+  <circle cx="1044" cy="908" r="8" class="dash"/>
+  <rect x="1080" y="892" width="180" height="32" rx="8" class="status-skipped"/>
+  <text x="1134" y="913" class="status-label">未执行</text>
+  </g>
+</svg>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root { color-scheme: light; font-family: Inter, "Microsoft YaHei", sans-serif; }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 18px; color: #10245a; background: #f7f9ff; }
+      h1 { margin: 0 0 6px; font-size: 16px; font-weight: 650; letter-spacing: -0.01em; }
+      p { margin: 0 0 16px; color: #5d6b91; font-size: 12px; line-height: 1.55; }
+      .actions { display: grid; gap: 10px; }
+      button { border: 1px solid #dbe4f4; border-radius: 10px; padding: 11px 12px; color: #173a9b; background: #fff; font: inherit; font-size: 12px; cursor: pointer; text-align: left; }
+      button.primary { color: #fff; background: #1758ff; border-color: #1758ff; box-shadow: 0 5px 14px rgba(23,88,255,.22); }
+      button:hover { filter: brightness(.985); }
+      #status { min-height: 18px; margin-top: 14px; color: #5d6b91; font-size: 11px; line-height: 1.5; }
+      .ok { color: #25843b !important; }
+      .err { color: #b43c3c !important; }
+    </style>
+  </head>
+  <body>
+    <h1>Windows Quick Setup · 原生层生成器</h1>
+    <p>将已确认的 MVP 页面写入「01 · MVP Screens」；批准 PNG 参考图资源保留在「00 · Foundations」。</p>
+    <div class="actions">
+      <button class="primary" id="build">生成 P01 · 概览原生页面</button>
+      <button class="primary" id="build-p02">生成 P02 · 系统设置原生页面</button>
+      <button class="primary" id="build-p03">生成 P03 · 恢复快照原生页面</button>
+      <button class="primary" id="build-p03-detail">生成 P03 · 快照详情原生页面</button>
+      <button class="primary" id="build-p03-confirm">生成 P03 · 恢复快照确认原生页面</button>
+      <button class="primary" id="build-p03-default-confirm">生成 P03 · 恢复 Windows 默认确认原生页面</button>
+      <button class="primary" id="build-p04">生成 P04 · 应用进度原生页面</button>
+      <button class="primary" id="build-p04-success">生成 P04 · 应用结果成功原生页面</button>
+      <button class="primary" id="build-p04-partial">生成 P04 · 应用结果部分成功原生页面</button>
+      <button class="primary" id="build-p04-failure">生成 P04 · 应用结果失败原生页面</button>
+      <button class="primary" id="build-p04-verify-failure">生成 P04 · 验证失败结果原生页面</button>
+      <button class="primary" id="build-p04-restart">生成 P04 · 需要重启结果原生页面</button>
+      <button class="primary" id="build-p04-restore-confirm">生成 P04 · 恢复应用前状态确认态</button>
+      <button class="primary" id="build-p05-risk">生成 P05 · 高风险设置确认态</button>
+      <button class="primary" id="connect-prototype">连接 Prototype 原型连线</button>
+      <button id="clean">删除本工具生成的 P01</button>
+      <button id="clean-p02">删除本工具生成的 P02</button>
+      <button id="clean-p03">删除本工具生成的 P03</button>
+      <button id="clean-p03-detail">删除本工具生成的 P03 快照详情</button>
+      <button id="clean-p03-confirm">删除本工具生成的 P03 恢复确认</button>
+      <button id="clean-p03-default-confirm">删除本工具生成的 P03 默认恢复确认</button>
+      <button id="clean-p04">删除本工具生成的 P04 应用进度</button>
+      <button id="clean-p04-success">删除本工具生成的 P04 应用结果成功页</button>
+      <button id="clean-p04-partial">删除本工具生成的 P04 应用结果部分成功页</button>
+      <button id="clean-p04-failure">删除本工具生成的 P04 应用结果失败页</button>
+      <button id="clean-p04-verify-failure">删除本工具生成的 P04 验证失败结果页</button>
+      <button id="clean-p04-restart">删除本工具生成的 P04 需要重启结果页</button>
+      <button id="clean-p04-restore-confirm">删除本工具生成的 P04 恢复应用前状态确认态</button>
+      <button id="clean-p05-risk">删除本工具生成的 P05 高风险设置确认态</button>
+    </div>
+    <div id="status">等待操作</div>
+    <script>
+      const status = document.getElementById('status');
+      function send(type) {
+        status.className = '';
+        status.textContent = type.startsWith('build')
+          ? '正在生成可编辑图层…'
+          : (type === 'connect-prototype' ? '正在连接 Prototype…' : '正在清理…');
+        parent.postMessage({ pluginMessage: { type } }, '*');
+      }
+      document.getElementById('build').onclick = () => send('build-p01');
+      document.getElementById('build-p02').onclick = () => send('build-p02');
+      document.getElementById('build-p03').onclick = () => send('build-p03');
+      document.getElementById('build-p03-detail').onclick = () => send('build-p03-detail');
+      document.getElementById('build-p03-confirm').onclick = () => send('build-p03-confirm');
+      document.getElementById('build-p03-default-confirm').onclick = () => send('build-p03-default-confirm');
+      document.getElementById('build-p04').onclick = () => send('build-p04');
+      document.getElementById('build-p04-success').onclick = () => send('build-p04-success');
+      document.getElementById('build-p04-partial').onclick = () => send('build-p04-partial');
+      document.getElementById('build-p04-failure').onclick = () => send('build-p04-failure');
+      document.getElementById('build-p04-verify-failure').onclick = () => send('build-p04-verify-failure');
+      document.getElementById('build-p04-restart').onclick = () => send('build-p04-restart');
+      document.getElementById('build-p04-restore-confirm').onclick = () => send('build-p04-restore-confirm');
+      document.getElementById('build-p05-risk').onclick = () => send('build-p05-risk');
+      document.getElementById('connect-prototype').onclick = () => send('connect-prototype');
+      document.getElementById('clean').onclick = () => send('clean-p01');
+      document.getElementById('clean-p02').onclick = () => send('clean-p02');
+      document.getElementById('clean-p03').onclick = () => send('clean-p03');
+      document.getElementById('clean-p03-detail').onclick = () => send('clean-p03-detail');
+      document.getElementById('clean-p03-confirm').onclick = () => send('clean-p03-confirm');
+      document.getElementById('clean-p03-default-confirm').onclick = () => send('clean-p03-default-confirm');
+      document.getElementById('clean-p04').onclick = () => send('clean-p04');
+      document.getElementById('clean-p04-success').onclick = () => send('clean-p04-success');
+      document.getElementById('clean-p04-partial').onclick = () => send('clean-p04-partial');
+      document.getElementById('clean-p04-failure').onclick = () => send('clean-p04-failure');
+      document.getElementById('clean-p04-verify-failure').onclick = () => send('clean-p04-verify-failure');
+      document.getElementById('clean-p04-restart').onclick = () => send('clean-p04-restart');
+      document.getElementById('clean-p04-restore-confirm').onclick = () => send('clean-p04-restore-confirm');
+      document.getElementById('clean-p05-risk').onclick = () => send('clean-p05-risk');
+      onmessage = (event) => {
+        const msg = event.data.pluginMessage;
+        if (!msg) return;
+        status.className = msg.ok ? 'ok' : 'err';
+        status.textContent = msg.message;
+      };
+    </script>
+  </body>
+</html>

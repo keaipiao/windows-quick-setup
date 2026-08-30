@@ -1,0 +1,148 @@
+{
+  "name": "Windows Quick Setup · MVP Figma import",
+  "version": 1,
+  "targetFile": "F5DINyIYzlXEbGfMbuz8oW",
+  "targetPages": {
+    "foundations": "00 · Foundations",
+    "screens": "01 · MVP Screens",
+    "references": "99 · References"
+  },
+  "pixelPolicy": {
+    "referenceFormat": "PNG",
+    "preserveIntrinsicDimensions": true,
+    "allowAiRedraw": false,
+    "allowAiInpaint": false,
+    "referenceLayer": "locked-raster",
+    "illustrationLayer": "locked-raster",
+    "uiLayer": "native-or-dom-captured",
+    "prototypeHitArea": "transparent-overlay"
+  },
+  "screens": [
+    {
+      "id": "P01",
+      "frameName": "P01 · Overview · v6 · Pixel Reference",
+      "path": "design/references/overview-v6-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f13dd5749f79078cbca32ea082a6c5ca5b43df04a4ab694766633f9b9d4ccad2",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P02",
+      "frameName": "P02 · System Settings · v15 · Pixel Reference",
+      "path": "design/references/settings-v15-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f79d96a2ff434ee7525e0c2e036f485997230a2e243deeb8bdd42d1218b3f537",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P03-list",
+      "frameName": "P03 · Recovery List · v5 · Pixel Reference",
+      "path": "design/references/recovery-v5-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a544e625101d3750bb81c118fbc8e6587b036276676a30355cfa71da7d669bcb",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P03-detail",
+      "frameName": "P03 · Snapshot Detail · v3 · Pixel Reference",
+      "path": "design/references/recovery-detail-v3-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "52ff1568eee465bde2a0921410698425d7585ee494812d4431875276a541effe",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P03-confirm",
+      "frameName": "P03 · Recovery Snapshot Confirm · v1 · Pixel Reference",
+      "path": "design/references/recovery-confirm-v1-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "391d3fba169051ba5eb1f17406e3b30ee13821b1f0a5d625645c37c8d5b72514",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P03-default-confirm",
+      "frameName": "P03 · Windows Default Confirm · v1 · Pixel Reference",
+      "path": "design/references/recovery-default-confirm-v1-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6f4b66fd6ec734045e61fc51fb392927c8441bd67d9b1837252a6f6b3cf11c32",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P04-running",
+      "frameName": "P04 · Applying · v8 · Pixel Reference",
+      "path": "design/references/apply-v8-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1c04bdc4c5efcd5aea7bd4124529c5bd5d0a86d0ded1e9345b94680f6c5ff564",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P04-success",
+      "frameName": "P04 · Success · v1 · Pixel Reference",
+      "path": "design/references/apply-success-v1-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "856670e8a6dd298863dfa4e44dc348984bf4e1d4d297d6e42817321c434f49bc",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P04-partial",
+      "frameName": "P04 · Partial Applied · v1 · Pixel Reference",
+      "path": "design/references/apply-partial-v1-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1815f74a063900dbe5d98122fbffd51145b10a2925f6f46f2a6c1b9d4369ffd1",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P04-apply-failure",
+      "frameName": "P04 · Application Failure · v2 · Pixel Reference",
+      "path": "design/references/apply-failure-v2-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ee6d6e7a61255944553e7674c92ca4af3ccbae9b1138123400e26a6dbd6591b4",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P04-verify-failure",
+      "frameName": "P04 · Verification Failure · v1 · Pixel Reference",
+      "path": "design/references/apply-verify-failure-v1-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a04a2865d069fe927a72824fb09189715506bd1b9c3f6ff65fba39d4bd6e6c47",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P04-restart",
+      "frameName": "P04 · Restart Windows Required · v2 · Pixel Reference",
+      "path": "design/references/apply-restart-v2-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a05bb8eaebf0568a7b62a70297592cf21cf8cf0e35ca9297e464c55e41ff4321",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P04-restore",
+      "frameName": "P04 · Restore Before State · v3 · Pixel Reference",
+      "path": "design/references/apply-restore-confirm-v3-soft-material.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b0bb920d9ba217feb08e5c17add88de7506a015146db1206f1e4deeeed894c09",
+      "importMode": "full-reference"
+    },
+    {
+      "id": "P05",
+      "frameName": "P05 · High-risk Confirmation · v5 · Pixel Reference",
+      "path": "design/references/risk-dialog-v5-soft-material.png",
+      "width": 1595,
+      "height": 986,
+      "sha256": "9b3f3143215b0c9006a65815279d99c2090c681af18746c19ad477239acf3c92",
+      "importMode": "full-reference"
+    }
+  ]
+}

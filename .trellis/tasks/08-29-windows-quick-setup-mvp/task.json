@@ -1,0 +1,29 @@
+{
+  "id": "windows-quick-setup-mvp",
+  "name": "windows-quick-setup-mvp",
+  "title": "Windows Quick Setup MVP",
+  "description": "规划并实现 Windows 11 快速系统设置 MVP：首版九个设置组、官方优先与实验性分级、逐次应用快照、快照恢复和 Windows 默认独立恢复。",
+  "status": "in_progress",
+  "dev_type": null,
+  "scope": null,
+  "package": null,
+  "priority": "P1",
+  "creator": "piaopiao",
+  "assignee": "piaopiao",
+  "createdAt": "2026-08-29",
+  "completedAt": null,
+  "branch": "main",
+  "base_branch": "main",
+  "worktree_path": null,
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [],
+  "parent": null,
+  "relatedFiles": [],
+  "notes": "Figma MVP v1.0 frozen on 2026-08-30. Next step is Tauri 2 + Svelte project scaffolding.",
+  "meta": {
+    "designFreeze": "design/FIGMA-BASELINE.md",
+    "license": "MIT"
+  }
+}

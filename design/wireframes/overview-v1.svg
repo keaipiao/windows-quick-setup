@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Windows Quick Setup 概览页 SVG 线框 v1</title>
+  <desc id="desc">Windows Quick Setup 概览页的灰阶线框，包含全局导航、系统状态、设置状态、最近快照和快速操作。</desc>
+
+  <style>
+    .window { fill: #f7f7f7; stroke: #858585; stroke-width: 1.5; }
+    .surface { fill: #ffffff; stroke: #b7b7b7; stroke-width: 1.2; }
+    .surface-muted { fill: #eeeeee; stroke: #b7b7b7; stroke-width: 1.2; }
+    .line { stroke: #b7b7b7; stroke-width: 1; }
+    .line-strong { stroke: #858585; stroke-width: 1.2; }
+    .dash { fill: none; stroke: #9b9b9b; stroke-width: 1; stroke-dasharray: 5 4; }
+    .ink { fill: #202020; }
+    .muted { fill: #686868; }
+    .micro { fill: #858585; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body { fill: #202020; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .body-strong { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .section { fill: #202020; font: 600 16px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .title { fill: #202020; font: 600 28px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .hero-title { fill: #202020; font: 600 18px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .hero-value { fill: #202020; font: 600 22px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav { fill: #292929; font: 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .nav-selected { fill: #202020; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .icon { fill: none; stroke: #575757; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-fill { fill: #777777; }
+    .button { fill: #262626; }
+    .button-label { fill: #ffffff; font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .tag { fill: #e8e8e8; stroke: #a8a8a8; stroke-width: 1; }
+    .tag-label { fill: #4b4b4b; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+  </style>
+
+  <!-- Window frame -->
+  <rect x="20" y="20" width="1400" height="920" rx="18" class="window"/>
+  <rect x="20" y="20" width="1400" height="56" rx="18" fill="#fafafa"/>
+  <path d="M20 76H1420" class="line-strong"/>
+
+  <!-- Title bar -->
+  <rect x="46" y="38" width="18" height="18" rx="4" class="surface-muted"/>
+  <path d="M51 43h8M51 47h8M51 51h8" class="icon"/>
+  <text x="78" y="51" class="body-strong">Windows Quick Setup</text>
+  <text x="1324" y="52" class="body">—</text>
+  <rect x="1356" y="39" width="14" height="14" class="dash"/>
+  <path d="M1392 40l14 14M1406 40l-14 14" class="icon"/>
+
+  <!-- Sidebar -->
+  <rect x="20" y="76" width="240" height="864" fill="#f2f2f2"/>
+  <path d="M260 76V940" class="line-strong"/>
+  <rect x="48" y="106" width="28" height="28" rx="8" class="surface-muted"/>
+  <path d="M56 114h12v12H56zM59 111v18M53 117h18" class="icon"/>
+  <text x="88" y="125" class="body-strong">快速设置</text>
+
+  <!-- Sidebar primary navigation -->
+  <rect x="36" y="176" width="192" height="48" rx="8" class="surface-muted"/>
+  <rect x="36" y="176" width="4" height="48" rx="2" fill="#404040"/>
+  <path d="M59 192l8-7 8 7v12H59zM63 204v-7h8v7" class="icon"/>
+  <text x="91" y="205" class="nav-selected">概览</text>
+
+  <path d="M59 251h16M59 256h16M59 261h10" class="icon"/>
+  <text x="91" y="261" class="nav">设置</text>
+
+  <path d="M59 306a9 9 0 1 0 9-9v5l-4-4M68 306h5" class="icon"/>
+  <text x="91" y="317" class="nav">恢复</text>
+
+  <!-- Sidebar footer -->
+  <path d="M59 844a9 9 0 1 1 18 0M61 844h14M68 840v8" class="icon"/>
+  <text x="91" y="849" class="nav">帮助</text>
+  <circle cx="67" cy="897" r="9" class="icon"/>
+  <path d="M67 891v6M67 901v1" class="icon"/>
+  <text x="91" y="902" class="nav">关于</text>
+
+  <!-- Main header -->
+  <text x="304" y="130" class="title">概览</text>
+  <text x="304" y="157" class="micro">Windows 11 · 当前用户 · 状态已于刚刚读取</text>
+  <rect x="1202" y="111" width="172" height="38" rx="8" class="surface"/>
+  <path d="M1222 124v12M1216 130h12" class="icon"/>
+  <text x="1242" y="135" class="body">重新读取状态</text>
+
+  <!-- Status hero -->
+  <rect x="304" y="190" width="1070" height="116" rx="14" class="surface"/>
+  <circle cx="356" cy="248" r="28" class="dash"/>
+  <path d="M343 248l9 9 18-20" class="icon"/>
+  <text x="404" y="234" class="hero-title">准备应用你的设置</text>
+  <text x="404" y="263" class="hero-value">9 个设置目标</text>
+  <text x="404" y="286" class="micro">8 个设置组 · 0 个待恢复快照冲突 · 所有修改会先生成快照</text>
+  <rect x="1172" y="228" width="166" height="40" rx="8" class="button"/>
+  <text x="1204" y="253" class="button-label">查看设置</text>
+
+  <!-- Main content section -->
+  <text x="304" y="352" class="section">设置状态</text>
+  <text x="424" y="352" class="micro">当前状态与目标状态将在设置页中详细确认</text>
+
+  <!-- Settings list -->
+  <rect x="304" y="376" width="700" height="500" rx="12" class="surface"/>
+
+  <!-- Row 1 -->
+  <path d="M338 397h20v15h-20zM338 412h20M343 421h10" class="icon"/>
+  <text x="382" y="405" class="body-strong">右键菜单</text>
+  <text x="382" y="425" class="micro">目标：默认显示完整经典菜单</text>
+  <rect x="840" y="397" width="86" height="24" rx="12" class="tag"/>
+  <text x="859" y="413" class="tag-label">实验性</text>
+  <path d="M966 402l6 6-6 6" class="icon"/>
+  <path d="M326 438H982" class="line"/>
+
+  <!-- Row 2 -->
+  <circle cx="348" cy="467" r="10" class="icon"/>
+  <circle cx="348" cy="467" r="3" class="icon-fill"/>
+  <path d="M348 451v-5M348 483v-5M332 467h-5M369 467h-5" class="icon"/>
+  <text x="382" y="463" class="body-strong">系统托盘图标</text>
+  <text x="382" y="483" class="micro">目标：当前图标全显 + 新软件自动显示</text>
+  <rect x="826" y="455" width="100" height="24" rx="12" class="tag"/>
+  <text x="841" y="471" class="tag-label">2 项目标</text>
+  <path d="M966 460l6 6-6 6" class="icon"/>
+  <path d="M326 496H982" class="line"/>
+
+  <!-- Row 3 -->
+  <path d="M338 519h20v13h-20zM342 515h12M342 536h12" class="icon"/>
+  <text x="382" y="525" class="body-strong">任务栏布局</text>
+  <text x="382" y="545" class="micro">目标：开始按钮左对齐，隐藏搜索/任务视图/小组件</text>
+  <rect x="838" y="517" width="88" height="24" rx="12" class="tag"/>
+  <text x="854" y="533" class="tag-label">部分生效</text>
+  <path d="M966 522l6 6-6 6" class="icon"/>
+  <path d="M326 558H982" class="line"/>
+
+  <!-- Row 4 -->
+  <path d="M338 580h20v15h-20zM341 576h14M343 599h10" class="icon"/>
+  <text x="382" y="587" class="body-strong">Alt+Tab Edge 标签</text>
+  <text x="382" y="607" class="micro">目标：每个 Edge 窗口只显示一个切换项</text>
+  <rect x="840" y="579" width="86" height="24" rx="12" class="tag"/>
+  <text x="859" y="595" class="tag-label">未应用</text>
+  <path d="M966 584l6 6-6 6" class="icon"/>
+  <path d="M326 620H982" class="line"/>
+
+  <!-- Row 5 -->
+  <path d="M338 641a10 10 0 1 0 18 7M338 647h-6v-6M358 648a10 10 0 1 0-18-7M358 642h6v6" class="icon"/>
+  <text x="382" y="648" class="body-strong">Windows Update</text>
+  <text x="382" y="668" class="micro">目标：自动管理或暂停到用户指定日期</text>
+  <rect x="840" y="640" width="86" height="24" rx="12" class="tag"/>
+  <text x="855" y="656" class="tag-label">已配置</text>
+  <path d="M966 645l6 6-6 6" class="icon"/>
+  <path d="M326 681H982" class="line"/>
+
+  <!-- Row 6 -->
+  <path d="M338 705h20v13h-20zM342 722h12M345 700v-5M351 700v-5" class="icon"/>
+  <text x="382" y="709" class="body-strong">电源与睡眠</text>
+  <text x="382" y="729" class="micro">目标：最佳性能、永不关屏、不睡眠/休眠</text>
+  <rect x="840" y="701" width="86" height="24" rx="12" class="tag"/>
+  <text x="859" y="717" class="tag-label">未应用</text>
+  <path d="M966 706l6 6-6 6" class="icon"/>
+  <path d="M326 742H982" class="line"/>
+
+  <!-- Row 7 -->
+  <rect x="338" y="763" width="20" height="17" rx="3" class="dash"/>
+  <path d="M343 763v-5a5 5 0 0 1 10 0v5M348 771v4" class="icon"/>
+  <text x="382" y="771" class="body-strong">UAC</text>
+  <text x="382" y="791" class="micro">目标：管理员应用启动时永不通知</text>
+  <rect x="831" y="762" width="95" height="24" rx="12" class="tag"/>
+  <text x="845" y="778" class="tag-label">高风险</text>
+  <path d="M966 767l6 6-6 6" class="icon"/>
+  <path d="M326 802H982" class="line"/>
+
+  <!-- Row 8 -->
+  <circle cx="348" cy="831" r="10" class="icon"/>
+  <path d="M348 824v8l5 3M348 813v-4M338 814l-3-3M358 814l3-3" class="icon"/>
+  <text x="382" y="832" class="body-strong">任务栏时钟</text>
+  <text x="382" y="852" class="micro">目标：显示秒钟</text>
+  <rect x="840" y="823" width="86" height="24" rx="12" class="tag"/>
+  <text x="859" y="839" class="tag-label">未应用</text>
+  <path d="M966 828l6 6-6 6" class="icon"/>
+
+  <!-- Right column: Snapshot -->
+  <text x="1040" y="352" class="section">最近快照</text>
+  <rect x="1040" y="376" width="334" height="208" rx="12" class="surface"/>
+  <rect x="1070" y="408" width="42" height="50" rx="6" class="surface-muted"/>
+  <path d="M1081 419h20v27h-20zM1086 414h10M1086 425h10M1086 433h10" class="icon"/>
+  <text x="1134" y="423" class="body-strong">应用前快照</text>
+  <text x="1134" y="447" class="micro">今天 10:24 · 9 个目标</text>
+  <path d="M1070 478H1344" class="line"/>
+  <text x="1070" y="511" class="micro">用于恢复修改前的真实状态</text>
+  <text x="1070" y="543" class="body">查看快照详情</text>
+  <path d="M1308 537l6 6-6 6" class="icon"/>
+
+  <!-- Right column: Quick actions -->
+  <text x="1040" y="630" class="section">快速操作</text>
+  <rect x="1040" y="654" width="334" height="222" rx="12" class="surface"/>
+  <text x="1070" y="690" class="body-strong">应用已选择的目标</text>
+  <text x="1070" y="715" class="micro">应用前会自动生成新的恢复快照</text>
+  <rect x="1070" y="744" width="274" height="42" rx="8" class="button"/>
+  <text x="1141" y="770" class="button-label">应用全部目标</text>
+  <rect x="1070" y="802" width="274" height="42" rx="8" class="surface-muted"/>
+  <text x="1145" y="828" class="body">打开恢复页</text>
+
+  <!-- Wireframe note -->
+  <path d="M304 903H1374" class="line"/>
+  <text x="304" y="925" class="micro">P01 概览页 · SVG 线框 v1 · 颜色、材质、图标细节将在 Soft Material 高保真阶段确定</text>
+</svg>
