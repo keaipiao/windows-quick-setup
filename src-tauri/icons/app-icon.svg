@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="surface" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F9FF"/>
+      <stop offset="1" stop-color="#DDE9FF"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="128" y1="96" x2="386" y2="414" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5F91FF"/>
+      <stop offset="1" stop-color="#1E5CE5"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#315FAE" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#surface)"/>
+  <g filter="url(#shadow)">
+    <rect x="104" y="104" width="136" height="136" rx="30" fill="url(#tile)"/>
+    <rect x="272" y="104" width="136" height="136" rx="30" fill="#8BB1FF"/>
+    <rect x="104" y="272" width="136" height="136" rx="30" fill="#8BB1FF"/>
+    <rect x="272" y="272" width="136" height="136" rx="30" fill="url(#tile)"/>
+  </g>
+  <path d="M132 132h80v80h-80zM300 132h80v80h-80zM132 300h80v80h-80zM300 300h80v80h-80z" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="4"/>
+</svg>

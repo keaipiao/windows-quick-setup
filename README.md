@@ -23,6 +23,33 @@ Windows 11 快速系统设置工具：在一个清晰、可恢复的界面中读
 
 Tauri 2、Svelte 5、TypeScript、Vite、Tailwind CSS、shadcn-svelte/Bits UI，以及负责 Windows 设置 provider、快照、验证和权限边界的 Rust 层。
 
+## 本地开发
+
+当前代码已包含可交互的 Tauri UI 预览和 mock IPC；它不会修改真实 Windows 设置。真实 provider、快照存储和权限 broker 按 `.trellis/tasks/08-29-windows-quick-setup-mvp/implement.md` 的阶段逐步接入。
+
+环境要求：Windows 10/11、Node.js、Rust stable MSVC、Visual Studio Build Tools（Desktop development with C++）和 WebView2 Runtime。
+
+```powershell
+npm install
+npm run check
+npm run build
+cargo check --manifest-path src-tauri/Cargo.toml
+```
+
+启动 Tauri 桌面预览时，请在 Visual Studio Developer PowerShell/Command Prompt 中运行：
+
+```powershell
+npm run tauri:dev
+```
+
+生成 Windows release 构建：
+
+```powershell
+npm run tauri:build
+```
+
+Tauri 的 `src-tauri/gen/` 和构建产物默认不纳入版本控制；Figma 基线、批准插画资产和前端代码会保留在仓库中。
+
 ## 开源协议
 
 本项目使用 [MIT License](LICENSE)。第三方工具和素材仍受其各自许可证约束。

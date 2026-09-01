@@ -15,6 +15,15 @@
 
 > Checkpoint: Figma MVP v1.0 is frozen in `design/FIGMA-BASELINE.md` on 2026-08-30. Implementation begins at Stage 1.
 
+## 当前实施记录（2026-09-01）
+
+- [x] 完成 Tauri 2 + Svelte 5 + TypeScript + Vite 工程骨架，并接入 Tailwind CSS 4。
+- [x] 建立前端应用壳、导航、概览、系统设置、恢复快照、快照详情、应用进度/结果和风险确认交互。
+- [x] 接入 Figma 冻结基线中的 P01 插画资产；侧栏底部使用透明命中区域复用批准的 3D 玻璃牌匾，不重绘为平面按钮。
+- [x] 建立 mock IPC 与设置合同，明确当前预览不会写注册表、调用系统命令、提权或重启 Windows。
+- [x] 通过 `npm run check`、`npm run build`、`cargo check` 和 `npm run tauri:build`；已验证 Windows 桌面预览的主要页面和恢复确认流程。
+- [ ] 真实 Windows provider、快照持久化、权限边界和集成测试尚未接入；以下阶段清单仍以实际 provider 完成为准。
+
 ## 阶段 1：项目骨架与开发约束
 
 - [ ] 初始化 Tauri 2 + Svelte 5 + TypeScript + Vite 工程。
