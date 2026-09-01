@@ -29,8 +29,8 @@
 
   <div class="sidebar-art" aria-hidden="true"></div>
   <div class="sidebar-bottom">
-    <button class="soft-link"><Icon name="info" size={20} /> 关于</button>
     <button class="soft-link"><Icon name="spark" size={20} /> 帮助与反馈</button>
+    <button class="soft-link"><Icon name="info" size={20} /> 关于</button>
     <div class="build-note">PREVIEW BUILD <span>0.1.0</span></div>
   </div>
 </aside>

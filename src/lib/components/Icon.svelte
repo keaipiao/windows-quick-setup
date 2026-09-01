@@ -25,6 +25,7 @@
   {:else if name === 'spark'}<path d="m12 2 1.4 6.6L20 10l-6.6 1.4L12 18l-1.4-6.6L4 10l6.6-1.4zM19 17v5M21.5 19.5h-5"/>
   {:else if name === 'check'}<path d="m5 12 4.5 4.5L19 7"/>
   {:else if name === 'arrow'}<path d="m9 18 6-6-6-6"/>
+  {:else if name === 'arrow-left'}<path d="m15 18-6-6 6-6"/>
   {:else if name === 'info'}<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>
   {:else if name === 'warning'}<path d="m12 3 9 17H3z"/><path d="M12 9v4M12 16h.01"/>
   {:else if name === 'archive'}<path d="M4 5h16v4H4zM6 9v10h12V9M9 13h6"/>
